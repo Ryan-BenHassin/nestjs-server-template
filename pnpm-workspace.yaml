@@ -1,0 +1,8 @@
+packages:
+  - "apps/api"
+  - "apps/dashboard"
+
+onlyBuiltDependencies:
+  - "@nestjs/core"
+  - "@swc/core"
+  - bcrypt

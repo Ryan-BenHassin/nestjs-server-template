@@ -46,3 +46,13 @@ temp/
 
 # Backups
 backups/
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+apps/mobile/build/
+apps/mobile/.packages
+
+# Next.js
+apps/dashboard/.next/
+apps/dashboard/out/
