@@ -1,28 +1,4 @@
-# Takawan
-
-Takawan is a robotics and IoT learning platform for kids. This monorepo holds:
-
-- `apps/api`: NestJS API (from the server template): PostgreSQL, JWT auth, Swagger, Docker services.
-- `apps/dashboard`: Next.js dashboard for instructors.
-- `apps/mobile`: Flutter app (Android, iOS, web).
-
-## Monorepo commands
-
-```bash
-pnpm install            # install all JS workspaces
-pnpm api:dev            # run the API with hot reload
-pnpm api:test           # API unit tests
-pnpm dashboard:dev      # run the dashboard
-pnpm dashboard:build    # build the dashboard
-cd apps/mobile && flutter test   # Flutter tests
-```
-
-The API health check is at `GET /health`.
-
----
-
-# NestJS Server Template (API)
-
+# NestJS Server Template
 
 A ready-to-use NestJS server template with common configurations for building scalable APIs.
 
