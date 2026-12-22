@@ -17,12 +17,16 @@
    ```bash
    cp .env.example .env
    ```
-   Edit `.env` with your preferred settings.
+   Edit `.env` with your preferred settings. Replace every example password
+   and secret with a random one (`openssl rand -hex 32`), and set
+   `REDIS_PASSWORD` if anything but your own programs runs on this machine.
 
 3. **Start infrastructure**
    ```bash
    docker-compose up -d
    ```
+   This compose file is for local development only. It listens on 127.0.0.1;
+   don't widen that to share a service, and don't use it to run a server.
 
 4. **Database setup**
    ```bash
